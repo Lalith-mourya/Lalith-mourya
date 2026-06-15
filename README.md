@@ -1,5 +1,5 @@
 # 💫 About Me:
- I'm Lalith Mourya and I'm in  my 3rd year at **VIT-AP University**, pursuing a degree in Computer Science.  <br> I'm deeply passionate about **Machine Learning** and building **intelligent agents** that can learn, adapt, and solve real-world problems.  <br> Whether it's exploring supervised models, crafting ML pipelines, or experimenting with autonomous agents — I'm always driven by curiosity and a love for innovation.
+ I'm Lalith Mourya and I'm in  my 4th year at **VIT-AP University**, pursuing a degree in Computer Science.  <br> I'm deeply passionate about **Machine Learning** and building **intelligent agents** that can learn, adapt, and solve real-world problems.  <br> Whether it's exploring supervised models, crafting ML pipelines, or experimenting with autonomous agents — I'm always driven by curiosity and a love for innovation.
 
 
 ## 🌐 Socials:
